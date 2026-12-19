@@ -1,0 +1,7 @@
+The trained model (firmware/model/words.bin, and the full-precision weights on Hugging Face at
+https://huggingface.co/jmclean/esp32-word-predictor) is licensed under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+It was trained on SODA (CC BY 4.0, Kim et al., 2023, https://arxiv.org/abs/2212.10465),
+FineWeb (ODC-By 1.0) and NSW popular baby names (data.nsw.gov.au).
